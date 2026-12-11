@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MesscherMarket Studio websites</title>
+<meta name="claude:search" content="A portfolio page for a small web design studio offering one-page websites for small businesses at a flat price. It shows four concept website designs for fictional businesses, each drawn inside a browser window frame. Bold market-stall colours, poster-like layout. Also known as a web design portfolio or sample work page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Inter:wght@400;600&family=Fraunces:opsz,wght@9..144,600&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: friendly, direct, a small studio talking to a busy owner.
+   IDEA: a market stall — striped awning over a counter of finished goods (the sites).
+   PICTURE: awning stripes + four live mini-sites in browser frames.
+   COLOUR and TYPE: tomato red + white awning, deep ink, mustard accent; Archivo black + Inter.
+   LAYOUT: awning hero with price tag, then stall shelf of concepts, then how it works, contact. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#17120f);--ink:light-dark(#1d1714,#f6efe9);--soft:light-dark(#5d524c,#c9bcb3);--red:#e2412c;--mus:#f2b632;--line:light-dark(#eadfd8,#3a2f29);--card:light-dark(#fff,#211a16)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.awn{height:64px;background:repeating-linear-gradient(90deg,var(--red) 0 60px,#fff 60px 120px);position:relative}
+.awn::after{content:"";position:absolute;left:0;right:0;bottom:-22px;height:22px;background:radial-gradient(circle at 30px 0,var(--red) 29px,transparent 30px) 0 0/120px 22px repeat-x,radial-gradient(circle at 90px 0,#fff 29px,transparent 30px) 0 0/120px 22px repeat-x;filter:drop-shadow(0 4px 3px rgba(0,0,0,.12))}
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;padding-top:clamp(48px,6vw,88px)}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:900}
+.hero p{font-size:17px;color:var(--soft);max-width:60ch;margin:18px 0 0}
+.brand{display:flex;align-items:center;gap:10px;font:700 15px Archivo,sans-serif;margin-bottom:22px}
+.brand b{background:var(--ink);color:var(--bg);border-radius:6px;padding:4px 8px}
+.tag{justify-self:center;position:relative;background:var(--mus);color:#1d1714;width:min(100%,320px);aspect-ratio:1/1.1;border-radius:18px;display:grid;place-content:center;text-align:center;transform:rotate(-4deg);box-shadow:0 18px 40px rgba(0,0,0,.18),inset 0 -10px 0 rgba(0,0,0,.08)}
+.tag::before{content:"";position:absolute;top:22px;left:50%;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:var(--bg);box-shadow:inset 0 2px 4px rgba(0,0,0,.25)}
+.tag small{font:700 15px Archivo,sans-serif}
+.tag strong{font:900 clamp(72px,10vw,108px)/1 Archivo,sans-serif;white-space:nowrap}
+.tag span{font-size:15px;padding:0 24px}
+@media(max-width:600px){.hero{grid-template-columns:1fr}.tag{width:240px}}
+</style>
+<div class="awn" aria-hidden="true"></div>
+<header class="band"><div class="wrap hero">
+  <div>
+    <div class="brand"><b>MM</b> MesscherMarket Studio</div>
+    <h1>A clean, mobile-ready website for your business, built for one flat price.</h1>
+    <p>We design and build a one-page site that tells customers who you are, what you do, and how to reach you. No monthly design fee, no long contracts. Below are four sample sites to show the kind of work you get.</p>
+  </div>
+  <div class="tag" role="img" aria-label="Price tag: 45 dollars flat"><small>One-page website</small><strong>$45</strong><span>flat fee, introductory price</span></div>
+</div></header>
+
+<style>
+.shelf h2{font-size:clamp(28px,3.5vw,38px)}
+.note{font-size:14px;color:var(--soft);margin:8px 0 28px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}}
+.win{border-radius:14px;overflow:hidden;background:var(--card);border:1px solid var(--line);box-shadow:0 14px 34px rgba(0,0,0,.10)}
+.bar{display:flex;align-items:center;gap:6px;padding:10px 12px;background:light-dark(#f1ebe7,#2a221d);font-size:13px;color:var(--soft)}
+.bar i{width:10px;height:10px;border-radius:50%;background:#d9cfc9}.bar i:nth-child(1){background:#f0645a}.bar i:nth-child(2){background:#f3be4c}.bar i:nth-child(3){background:#5cc46b}
+.bar span{margin-left:8px;background:var(--bg);border-radius:6px;padding:2px 10px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site{color:#1b1b1b;background:#fff;font-size:14px}
+.site nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 18px;flex-wrap:wrap}
+.site nav ul{display:flex;gap:14px;list-style:none;margin:0;padding:0;font-size:13px;flex-wrap:wrap}
+.site .h{padding:28px 18px 30px;position:relative;overflow:hidden}
+.site .h h3{font-size:clamp(24px,3vw,32px);max-width:15ch}
+.site .h p{max-width:34ch;margin:10px 0 16px}
+.btn{display:inline-block;padding:10px 16px;border-radius:8px;font-weight:600;font-size:14px;text-decoration:none}
+.site .s{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:16px 18px}
+.site .s div{padding:12px;border-radius:10px;font-size:13px}.site .s b{display:block;font-size:14px;margin-bottom:2px}
+.site footer{padding:12px 18px;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+@media(max-width:480px){.site .s{grid-template-columns:1fr}}
+.cap{padding:14px 16px;font-size:14px;color:var(--soft);border-top:1px solid var(--line)}.cap b{color:var(--ink)}
+/* concept 1: roofing */
+.c1 nav{background:#1f2a36;color:#fff}.c1 .h{background:#1f2a36;color:#fff}.c1 .h h3{font-family:Oswald,sans-serif;text-transform:none}.c1 .btn{background:#ff7a1a;color:#1f2a36}
+.c1 .s div{background:#eef2f6}.c1 footer{background:#ff7a1a;color:#1f2a36;font-weight:600}
+/* concept 2: florist */
+.c2 nav{background:#f6f1ea}.c2 .h{background:#2f5d3a;color:#fff}.c2 .h h3{font-family:Fraunces,serif}.c2 .btn{background:#f4a7b9;color:#2f2a22}
+.c2 .s div{background:#f6f1ea}.c2 footer{background:#2f5d3a;color:#fff}
+/* concept 3: barber */
+.c3 nav{background:#111;color:#fff}.c3 .h{background:#111;color:#fff}.c3 .h h3{font-family:Oswald,sans-serif;letter-spacing:.5px}.c3 .btn{background:#d72631;color:#fff}
+.c3 .s div{background:#f3f3f3;border-left:4px solid #d72631}.c3 footer{background:#111;color:#bbb}
+/* concept 4: tacos */
+.c4 nav{background:#ffcc29}.c4 .h{background:#0e7c7b;color:#fff}.c4 .h h3{font-family:Archivo,sans-serif;font-weight:900}.c4 .btn{background:#ffcc29;color:#14302f}
+.c4 .s div{background:#fff6d6}.c4 footer{background:#14302f;color:#ffcc29}
+.art{position:absolute;right:12px;bottom:0;width:38%;max-width:180px;height:auto;opacity:.95}
+@media(max-width:480px){.art{opacity:.25}}
+</style>
+<section class="band shelf"><div class="wrap">
+  <h2>Sample work</h2>
+  <p class="note">These are concept designs for made-up businesses, built to show our style. They are not past clients.</p>
+  <div class="grid">
+
+    <article class="win"><div class="bar"><i></i><i></i><i></i><span>ridgelineroofing.example</span></div>
+      <div class="site c1">
+        <nav><strong style="font-family:Oswald,sans-serif;font-size:17px">RIDGELINE Roofing</strong><ul><li>Services</li><li>Reviews</li><li>Contact</li></ul></nav>
+        <div class="h"><h3>Roof leaks fixed fast. Free estimates.</h3><p>Family-run roofing and gutter crew serving the tri-county area for 18 years.</p><a class="btn">Get a free estimate</a>
+          <svg class="art" viewBox="0 0 180 120" aria-hidden="true"><path d="M10 70 90 15l80 55" fill="none" stroke="#ff7a1a" stroke-width="10" stroke-linejoin="round"/><rect x="30" y="66" width="120" height="54" fill="#33475b"/><rect x="78" y="84" width="24" height="36" fill="#ff7a1a"/><rect x="44" y="78" width="22" height="18" fill="#9fb3c8"/><rect x="114" y="78" width="22" height="18" fill="#9fb3c8"/></svg></div>
+        <div class="s"><div><b>Repairs</b>Shingles, flashing, leaks</div><div><b>Replacements</b>Full tear-off and install</div><div><b>Gutters</b>Seamless gutters and guards</div></div>
+        <footer><span>Licensed and insured</span><span>Call (555) 014-2290</span></footer>
+      </div>
+      <div class="cap"><b>Home services.</b> Big call button, trust line, three services. Built for people searching on a phone with a leak.</div>
+    </article>
+
+    <article class="win"><div class="bar"><i></i><i></i><i></i><span>brambleandbloom.example</span></div>
+      <div class="site c2">
+        <nav><strong style="font-family:Fraunces,serif;font-size:17px;color:#2f5d3a">Bramble &amp; Bloom</strong><ul><li>Bouquets</li><li>Weddings</li><li>Visit</li></ul></nav>
+        <div class="h"><h3>Fresh flowers, arranged by hand every morning.</h3><p>Same-day local delivery on orders placed before noon.</p><a class="btn">Order a bouquet</a>
+          <svg class="art" viewBox="0 0 180 130" aria-hidden="true"><path d="M90 128V60M90 90 60 70M90 80l32-22" stroke="#9ccf9e" stroke-width="5" fill="none"/><g fill="#f4a7b9"><circle cx="90" cy="45" r="22"/><circle cx="55" cy="62" r="16"/><circle cx="126" cy="52" r="16"/></g><g fill="#ffd9e1"><circle cx="90" cy="45" r="9"/><circle cx="55" cy="62" r="6"/><circle cx="126" cy="52" r="6"/></g></svg></div>
+        <div class="s"><div><b>Everyday</b>Wrapped bouquets from $35</div><div><b>Events</b>Weddings and parties</div><div><b>Subscriptions</b>Weekly or monthly flowers</div></div>
+        <footer><span>Open Tue to Sat, 9 to 6</span><span>14 Elm Street</span></footer>
+      </div>
+      <div class="cap"><b>Retail shop.</b> Soft, photo-friendly look, clear hours and address, one order button.</div>
+    </article>
+
+    <article class="win"><div class="bar"><i></i><i></i><i></i><span>lowcountrybarber.example</span></div>
+      <div class="site c3">
+        <nav><strong style="font-family:Oswald,sans-serif;font-size:17px">LOW COUNTRY BARBER CO.</strong><ul><li>Cuts</li><li>Prices</li><li>Book</li></ul></nav>
+        <div class="h"><h3>Sharp cuts. No long wait.</h3><p>Walk-ins welcome. Book online to skip the line.</p><a class="btn">Book a chair</a>
+          <svg class="art" viewBox="0 0 90 130" aria-hidden="true" style="width:20%"><rect x="30" y="6" width="30" height="10" rx="4" fill="#ddd"/><rect x="33" y="16" width="24" height="98" fill="#fff"/><path d="M33 26l24-10M33 44l24-14M33 62l24-14M33 80l24-14M33 98l24-14" stroke="#d72631" stroke-width="7"/><path d="M33 34l24-10M33 52l24-14M33 70l24-14M33 88l24-14" stroke="#2457a7" stroke-width="4"/><rect x="30" y="114" width="30" height="10" rx="4" fill="#ddd"/></svg></div>
+        <div class="s"><div><b>Classic cut</b>$25</div><div><b>Skin fade</b>$30</div><div><b>Beard trim</b>$15</div></div>
+        <footer><span>Mon to Sat, 8 to 7</span><span>Walk-ins welcome</span></footer>
+      </div>
+      <div class="cap"><b>Personal services.</b> Prices up front and a booking button, the two things customers look for first.</div>
+    </article>
+
+    <article class="win"><div class="bar"><i></i><i></i><i></i><span>harborstreettacos.example</span></div>
+      <div class="site c4">
+        <nav><strong style="font-family:Archivo,sans-serif;font-weight:900;font-size:17px;color:#14302f">Harbor Street Tacos</strong><ul><li>Menu</li><li>Catering</li><li>Find us</li></ul></nav>
+        <div class="h"><h3>Street tacos, made to order.</h3><p>Corn tortillas pressed daily. Order ahead for pickup.</p><a class="btn">See the menu</a>
+          <svg class="art" viewBox="0 0 180 110" aria-hidden="true"><path d="M20 95a70 70 0 0 1 140 0Z" fill="#ffcc29"/><path d="M34 88c10-26 30-40 56-40s46 14 56 40" fill="none" stroke="#6bbf59" stroke-width="10" stroke-linecap="round"/><g fill="#e2412c"><circle cx="70" cy="66" r="6"/><circle cx="100" cy="60" r="6"/><circle cx="125" cy="72" r="5"/></g></svg></div>
+        <div class="s"><div><b>Tacos</b>Al pastor, carnitas, veggie</div><div><b>Plates</b>Rice, beans, two tacos</div><div><b>Catering</b>Taco bar for 20 or more</div></div>
+        <footer><span>Open daily 11 to 9</span><span>Pickup and delivery</span></footer>
+      </div>
+      <div class="cap"><b>Restaurant.</b> Menu up front, hours in the footer, bright colours that match the food.</div>
+    </article>
+
+  </div>
+</div></section>
+
+<style>
+.how{background:var(--ink);color:var(--bg)}
+.how h2{font-size:clamp(28px,3.5vw,38px);margin-bottom:24px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;list-style:none;margin:0;padding:0}
+.steps li{border-top:3px solid var(--mus);padding-top:14px}
+.steps b{display:block;font:700 20px Archivo,sans-serif;margin-bottom:6px}
+.inc{margin-top:36px;display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0}
+.inc li{border:1px solid color-mix(in srgb,var(--bg) 35%,transparent);border-radius:999px;padding:6px 14px;font-size:15px}
+@media(max-width:700px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="band how"><div class="wrap">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><b>Tell us about your business</b>Reply with your name, services, hours, and any photos or logo you have.</li>
+    <li><b>We build your page</b>You get a first version to review, with changes until it looks right.</li>
+    <li><b>You go live</b>We help you put it online and hand everything over. It is yours.</li>
+  </ol>
+  <ul class="inc" aria-label="What is included">
+    <li>Works on phones</li><li>Click-to-call button</li><li>Hours, address and map link</li><li>Services or menu section</li><li>Contact section</li>
+  </ul>
+</div></section>
+
+<style>
+.ct{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+.ct h2{font-size:clamp(28px,3.5vw,38px)}
+.mail{font:700 clamp(18px,2.4vw,24px) Archivo,sans-serif;background:var(--red);color:#fff;padding:14px 22px;border-radius:12px;text-decoration:none;overflow-wrap:anywhere}
+@media(max-width:700px){.ct{grid-template-columns:1fr}}
+.foot{font-size:14px;color:var(--soft);padding-top:0}
+</style>
+<section class="band"><div class="wrap ct">
+  <div><h2>Want one for your business?</h2><p style="color:var(--soft);margin:10px 0 0">Email us and we will reply with a few quick questions.</p></div>
+  <a class="mail" href="mailto:messchermarketstudio@gmail.com">messchermarketstudio@gmail.com</a>
+</div></section>
+<footer class="band foot"><div class="wrap">MesscherMarket Studio. Sample sites above are concepts for fictional businesses.</div></footer>
+<div class="awn" aria-hidden="true" style="height:18px"></div>
+</body>
+</html>
