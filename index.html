@@ -3,162 +3,321 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MesscherMarket Studio</title>
-<meta name="description" content="MesscherMarket Studio builds AI-assisted tools for market research, original product design, and small-business websites.">
+<title>MesscherMarket Studio · Simple websites for small businesses</title>
+<meta name="description" content="Clean, mobile-friendly websites for small businesses. Flat $45. Free preview draft before you pay.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --bg: #FBF8F3;
-    --surface: #FFFFFF;
-    --ink: #1F2328;
-    --muted: #5B6470;
-    --line: #E7E1D7;
-    --accent: #C4572E;
-    --accent-soft: #F6E3DA;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #16181B;
-      --surface: #1E2125;
-      --ink: #ECE8E1;
-      --muted: #A3A9B1;
-      --line: #30343A;
-      --accent: #E07A52;
-      --accent-soft: #3A2820;
-    }
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--ink);
-    font: 16px/1.65 Inter, system-ui, sans-serif;
-  }
-  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
-  header { padding: 28px 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
-  .logo { font-family: Fraunces, Georgia, serif; font-weight: 700; font-size: 20px; letter-spacing: -0.01em; }
-  .logo span { color: var(--accent); }
-  nav a { color: var(--muted); text-decoration: none; margin-left: 20px; font-size: 15px; }
-  nav a:hover { color: var(--ink); }
+:root{
+  --ink:#14213D;
+  --ink-2:#3C4A66;
+  --paper:#F5F7FA;
+  --white:#FFFFFF;
+  --line:#D9DEE6;
+  --sea:#2A6F97;
+  --sun:#FFC93C;
+  --sun-ink:#5A3E00;
+  --r-sm:6px;
+  --r-lg:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Public Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--sea)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sea);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-0.02em;margin:0}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.1;font-weight:700}
+h3{font-size:20px;font-weight:700}
+p{margin:0}
 
-  .hero { padding: 72px 0 64px; }
-  .eyebrow { color: var(--accent); font-weight: 600; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; }
-  h1 {
-    font-family: Fraunces, Georgia, serif; font-weight: 500;
-    font-size: clamp(36px, 6vw, 60px); line-height: 1.08; letter-spacing: -0.02em;
-    margin: 12px 0 20px; max-width: 16ch;
-  }
-  .lead { font-size: 19px; color: var(--muted); max-width: 58ch; margin: 0; }
+/* header */
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0}
+.mark{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:21px;color:var(--ink);text-decoration:none;letter-spacing:-0.02em}
+.top nav{display:flex;align-items:center;gap:22px}
+.top nav a{color:var(--ink-2);text-decoration:none;font-size:15px}
+.top nav a:hover{color:var(--ink)}
+.btn{display:inline-block;font:600 16px/1 "Public Sans",sans-serif;padding:15px 22px;border-radius:var(--r-sm);text-decoration:none;border:2px solid var(--ink)}
+.btn-main{background:var(--ink);color:var(--white)}
+.btn-main:hover{background:#22325A;border-color:#22325A}
+.btn-ghost{background:transparent;color:var(--ink)}
+.btn-ghost:hover{background:var(--white)}
+.top nav a.btn{padding:11px 16px;font-size:15px;color:var(--white)}
+.top nav a.btn:hover{color:var(--white)}
 
-  h2 { font-family: Fraunces, Georgia, serif; font-weight: 500; font-size: 30px; letter-spacing: -0.01em; margin: 0 0 8px; }
-  section { padding: 56px 0; border-top: 1px solid var(--line); }
-  .sub { color: var(--muted); margin: 0 0 32px; max-width: 60ch; }
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center;padding:48px 0 88px}
+.hero h1{font-size:clamp(40px,6vw,68px);line-height:1.02;font-weight:800}
+.hero .lead{font-size:19px;color:var(--ink-2);margin:22px 0 30px;max-width:44ch}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.fine{margin-top:18px;font-size:14px;color:var(--ink-2)}
 
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; }
-  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 24px; }
-  .card h3 { margin: 12px 0 6px; font-size: 18px; }
-  .card p { margin: 0; color: var(--muted); font-size: 15px; }
-  .badge {
-    display: inline-block; font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px;
-    background: var(--accent-soft); color: var(--accent);
-  }
-  .badge.soon { background: transparent; color: var(--muted); border: 1px solid var(--line); }
+/* browser frame (the signature element) */
+.browser{position:relative;background:var(--white);border:2px solid var(--ink);border-radius:var(--r-lg);overflow:hidden;box-shadow:10px 10px 0 var(--ink)}
+.bar{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:2px solid var(--ink);background:var(--paper)}
+.dots{display:flex;gap:6px}
+.dots i{width:10px;height:10px;border-radius:50%;border:1.5px solid var(--ink);display:block}
+.url{flex:1;background:var(--white);border:1.5px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13px;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.screens{position:relative;height:360px}
+.screen{position:absolute;inset:0;padding:22px;display:flex;flex-direction:column;gap:14px;opacity:0;transition:opacity .6s ease}
+.screen.on{opacity:1}
+@media (prefers-reduced-motion:reduce){.screen{transition:none}}
+.s-nav{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:600}
+.s-nav span:last-child{font-weight:500;opacity:.75}
+.s-hero{border-radius:10px;padding:22px;flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:8px}
+.s-hero b{font-family:"Bricolage Grotesque",sans-serif;font-size:28px;line-height:1.05;letter-spacing:-0.02em}
+.s-hero small{font-size:13px;opacity:.85}
+.s-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.s-row div{border-radius:8px;padding:10px;font-size:12px;font-weight:600}
+.s-call{align-self:flex-start;border-radius:6px;padding:8px 12px;font-size:13px;font-weight:700}
+/* sample 1: roofer */
+.roof .s-hero{background:#1F3A2E;color:#F2EFE6}
+.roof .s-row div{background:#E8EFE9;color:#1F3A2E}
+.roof .s-call{background:#E9B44C;color:#2B1D00}
+/* sample 2: barber */
+.barb{background:#111827;color:#F9FAFB}
+.barb .s-hero{background:linear-gradient(0deg,#B91C1C,#B91C1C) left/8px 100% no-repeat,#1F2937;color:#F9FAFB;padding-left:30px}
+.barb .s-row div{background:#1F2937;color:#F9FAFB}
+.barb .s-call{background:#F9FAFB;color:#111827}
+/* sample 3: food truck */
+.taco{background:#FFF7E8}
+.taco .s-hero{background:#F46036;color:#FFF7E8}
+.taco .s-row div{background:#FFE3B3;color:#6B2D12}
+.taco .s-call{background:#2E294E;color:#FFF7E8}
+.picker{display:flex;gap:8px;padding:12px 14px;border-top:2px solid var(--ink);background:var(--paper)}
+.picker button{font:600 13px/1 "Public Sans",sans-serif;padding:8px 12px;border-radius:999px;border:1.5px solid var(--ink);background:var(--white);color:var(--ink);cursor:pointer}
+.picker button[aria-pressed="true"]{background:var(--ink);color:var(--white)}
+.sample-note{font-size:13px;color:var(--ink-2);margin-top:22px;text-align:right}
 
-  ol.steps { list-style: none; padding: 0; margin: 0; counter-reset: s; display: grid; gap: 14px; }
-  ol.steps li {
-    counter-increment: s; display: grid; grid-template-columns: 40px 1fr; gap: 12px; align-items: start;
-  }
-  ol.steps li::before {
-    content: counter(s); width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center;
-    background: var(--accent-soft); color: var(--accent); font-weight: 600; font-size: 14px;
-  }
-  ol.steps strong { display: block; }
-  ol.steps span { color: var(--muted); font-size: 15px; }
+/* sections */
+section{padding:88px 0;border-top:2px solid var(--ink)}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:44px}
+.head p{color:var(--ink-2);max-width:46ch}
 
-  ul.policy { margin: 0; padding-left: 20px; color: var(--muted); }
-  ul.policy li { margin-bottom: 8px; }
-  ul.policy strong { color: var(--ink); font-weight: 600; }
+/* what you get */
+.deal{display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:start}
+.tag{position:relative;background:var(--sun);color:var(--sun-ink);border:2px solid var(--ink);border-radius:var(--r-lg);padding:28px}
+.tag .price{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:88px;line-height:.9;letter-spacing:-0.04em;color:var(--ink)}
+.tag p{margin-top:12px;font-weight:500}
+.tag .btn{margin-top:22px;width:100%;text-align:center}
+.list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:28px 36px}
+.list li{padding-top:16px;border-top:1.5px solid var(--line)}
+.list strong{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:19px;letter-spacing:-0.01em;margin-bottom:4px}
+.list span{color:var(--ink-2);font-size:16px}
 
-  footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
-  footer a { color: var(--accent); }
-  .note { font-size: 13px; margin-top: 8px; }
+/* steps */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--white);border:2px solid var(--ink);border-radius:var(--r-lg);padding:22px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--white);font:700 16px/1 "Bricolage Grotesque",sans-serif;margin-bottom:16px}
+.steps h3{font-size:18px;margin-bottom:6px}
+.steps p{color:var(--ink-2);font-size:15px}
 
-  @media (max-width: 560px) {
-    header { flex-direction: column; align-items: flex-start; gap: 8px; }
-    nav a { margin: 0 16px 0 0; font-size: 14px; }
-    .hero { padding: 48px 0 44px; }
-  }
+/* faq */
+.faq{display:grid;gap:0;max-width:760px}
+.faq details{border-top:1.5px solid var(--line);padding:18px 0}
+.faq details:last-child{border-bottom:1.5px solid var(--line)}
+.faq summary{cursor:pointer;font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:24px;line-height:1;color:var(--sea)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--ink-2);margin-top:10px;max-width:64ch}
+
+/* contact */
+.contact{background:var(--ink);color:var(--white);border-top:none}
+.contact h2{font-size:clamp(34px,5vw,56px);max-width:16ch}
+.contact p{color:#C9D1E0;margin:18px 0 30px;max-width:48ch;font-size:18px}
+.contact .btn-main{background:var(--sun);color:var(--ink);border-color:var(--sun)}
+.contact .btn-main:hover{background:#FFD566;border-color:#FFD566}
+.contact .email{display:block;margin-top:18px;color:#C9D1E0;font-size:15px}
+.contact .email a{color:var(--white)}
+footer{background:var(--ink);color:#9AA6BD;font-size:14px;padding:0 0 40px}
+footer .wrap{border-top:1px solid #2C3B5C;padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;gap:44px;padding-bottom:64px}
+  .head{grid-template-columns:1fr;gap:12px}
+  .deal{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .top nav a:not(.btn){display:none}
+  .list{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .screens{height:350px}
+  .screen{padding:16px;gap:10px}
+  .s-nav span:last-child{display:none}
+  .s-hero b{font-size:24px}
+  .browser{box-shadow:6px 6px 0 var(--ink)}
+  section{padding:64px 0}
+  .sample-note{text-align:left}
+}
 </style>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <div class="logo">Messcher<span>Market</span> Studio</div>
-      <nav>
-        <a href="#tools">Tools</a>
-        <a href="#data">Data use</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </header>
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="#">MesscherMarket Studio</a>
+    <nav aria-label="Main">
+      <a href="#get">What you get</a>
+      <a href="#how">How it works</a>
+      <a href="#faq">Questions</a>
+      <a class="btn btn-main" href="#contact">Get a free preview</a>
+    </nav>
+  </header>
 
-    <div class="hero">
-      <div class="eyebrow">Independent studio</div>
-      <h1>Research first. Original work second.</h1>
-      <p class="lead">MesscherMarket Studio builds AI-assisted tools that study what's working in a market, then turn those lessons into original products, content and websites.</p>
+  <main>
+  <div class="hero">
+    <div>
+      <h1>A real website for your business, for $45.</h1>
+      <p class="lead">I build clean, simple websites for small businesses: your services, hours, photos, and a button customers can tap to call you. You see a free preview draft of your design before you pay anything.</p>
+      <div class="actions">
+        <a class="btn btn-main" href="#contact">Get a free preview</a>
+        <a class="btn btn-ghost" href="#get">See what's included</a>
+      </div>
+      <p class="fine">Flat price. No monthly fees from me. Usually done in a few days.</p>
     </div>
 
-    <section id="tools">
-      <h2>What we're building</h2>
-      <p class="sub">A small team of AI workers, each with one job, coordinated by a manager that reviews everything before it ships.</p>
-      <div class="grid">
-        <div class="card">
-          <span class="badge">In development</span>
-          <h3>Market Research Tool</h3>
-          <p>Reads public marketplace listing data (titles, tags, prices, photos, favorites) to find trends: popular niches, styles, color palettes, price ranges and seasonal demand.</p>
+    <div>
+      <div class="browser" aria-label="Sample website designs">
+        <div class="bar"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="url" id="url">coastalroofing.com</div></div>
+        <div class="screens">
+          <div class="screen roof on" data-url="coastalroofing.com">
+            <div class="s-nav"><span>Coastal Roofing Co.</span><span>Services · Reviews · Contact</span></div>
+            <div class="s-hero"><b>Roof repairs done right the first time.</b><small>Free estimates across the Grand Strand</small></div>
+            <div class="s-row"><div>Repairs</div><div>Replacements</div><div>Storm damage</div></div>
+            <div class="s-call">Call (843) 555-0142</div>
+          </div>
+          <div class="screen barb" data-url="faderoombarbers.com" aria-hidden="true">
+            <div class="s-nav"><span>The Fade Room</span><span>Cuts · Prices · Book</span></div>
+            <div class="s-hero"><b>Walk-ins welcome. Sharp cuts, every time.</b><small>Open Tue–Sat, 9am to 7pm</small></div>
+            <div class="s-row"><div>Fade $25</div><div>Beard $15</div><div>Kids $18</div></div>
+            <div class="s-call">Book a chair</div>
+          </div>
+          <div class="screen taco" data-url="tidewatertacos.com" aria-hidden="true">
+            <div class="s-nav"><span>Tidewater Tacos</span><span>Menu · Find us · Catering</span></div>
+            <div class="s-hero"><b>Fresh tacos, parked near you this week.</b><small>Check today's location before you head out</small></div>
+            <div class="s-row"><div>Fish tacos</div><div>Birria</div><div>Elote</div></div>
+            <div class="s-call">See today's spot</div>
+          </div>
         </div>
-        <div class="card">
-          <span class="badge soon">Planned</span>
-          <h3>Design Studio</h3>
-          <p>Turns research findings into original product concepts, with built-in checks to avoid trademarks and copied work.</p>
-        </div>
-        <div class="card">
-          <span class="badge soon">Planned</span>
-          <h3>Video &amp; Website Workers</h3>
-          <p>Researches and scripts video content, and builds clean, modern websites for local businesses.</p>
+        <div class="picker" role="group" aria-label="Choose a sample">
+          <button type="button" aria-pressed="true" data-i="0">Roofer</button>
+          <button type="button" aria-pressed="false" data-i="1">Barber</button>
+          <button type="button" aria-pressed="false" data-i="2">Food truck</button>
         </div>
       </div>
-    </section>
-
-    <section>
-      <h2>How the research tool works</h2>
-      <p class="sub">It studies patterns rather than copying listings.</p>
-      <ol class="steps">
-        <li><div><strong>Search</strong><span>Pulls public, active listings for a keyword through the official marketplace API.</span></div></li>
-        <li><div><strong>Analyze</strong><span>Describes each listing's style in general terms: typography, palette, wording structure, photo layout.</span></div></li>
-        <li><div><strong>Summarize</strong><span>Ranks listings by public demand signals and rolls the findings into a single market report.</span></div></li>
-        <li><div><strong>Brief</strong><span>Produces direction for original designs, plus a list of trademarks and phrases to avoid.</span></div></li>
-      </ol>
-    </section>
-
-    <section id="data">
-      <h2>Data use</h2>
-      <p class="sub">How the research tool handles marketplace data.</p>
-      <ul class="policy">
-        <li><strong>Read-only.</strong> It does not post, edit, message or buy anything.</li>
-        <li><strong>Public data only.</strong> It uses public listing information. It does not access buyer accounts, orders or personal data.</li>
-        <li><strong>Official API only.</strong> No scraping, and requests stay within published rate limits.</li>
-        <li><strong>Internal use.</strong> Results are used for the studio's own research and are not sold or shared.</li>
-        <li><strong>Short retention.</strong> Raw listing data is kept only as long as needed for a report and is refreshed from the API rather than stored long-term.</li>
-      </ul>
-    </section>
-
-    <footer id="contact">
-      <div>© <span id="yr">2026</span> MesscherMarket Studio · <a href="https://github.com/StoneMesscher">github.com/StoneMesscher</a></div>
-      <div class="note">Independent studio. Not affiliated with, endorsed by, or sponsored by any marketplace.</div>
-    </footer>
+      <p class="sample-note">Sample designs to show the style. These businesses are made up.</p>
+    </div>
   </div>
-<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+  </main>
+</div>
+
+<section id="get">
+  <div class="wrap">
+    <div class="head">
+      <h2>Everything a small business site needs, and nothing it doesn't.</h2>
+      <p>Most customers look you up on their phone before they call. A simple, fast site that answers their questions is what turns that search into a call.</p>
+    </div>
+    <div class="deal">
+      <div class="tag">
+        <div class="price">$45</div>
+        <p>One flat price for a one-page website. You only pay once you like the preview draft.</p>
+        <a class="btn btn-main" href="#contact">Get a free preview</a>
+      </div>
+      <ul class="list">
+        <li><strong>Works on every phone</strong><span>Looks right on phones, tablets, and computers.</span></li>
+        <li><strong>Tap to call or email</strong><span>Customers can reach you in one tap from the page.</span></li>
+        <li><strong>Your services and prices</strong><span>Clear sections for what you do and what it costs.</span></li>
+        <li><strong>Hours and location</strong><span>Where to find you and when you're open, with a map.</span></li>
+        <li><strong>Your photos and logo</strong><span>Send what you have. If you don't have a logo, I'll make a simple text one.</span></li>
+        <li><strong>Help getting it online</strong><span>I'll walk you through connecting your own web address.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="head">
+      <h2>How it works</h2>
+      <p>No calls required. Everything can happen over email.</p>
+    </div>
+    <ol class="steps">
+      <li><h3>Email me</h3><p>Tell me your business name and what you do. Send a few photos if you have them.</p></li>
+      <li><h3>Get a free preview</h3><p>I send you a preview draft of the design so you can see the look before deciding. It's a picture of the design, not the working site.</p></li>
+      <li><h3>Approve and pay</h3><p>Ask for changes, then pay the $45 once you're happy. I build the finished site after payment.</p></li>
+      <li><h3>Go live</h3><p>You get the finished, working site, and I help you put it online at your web address.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="head">
+      <h2>Questions</h2>
+      <p>If yours isn't here, just email me.</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Why is it only $45?</summary>
+        <p>I'm a small, independent studio building my portfolio. Simple one-page sites don't need agency prices, and the free preview means you're not taking a risk.</p>
+      </details>
+      <details>
+        <summary>What's in the free preview?</summary>
+        <p>A draft image of your homepage design so you can judge the look, layout, and colors. It isn't a working website or the final files. The finished site is built and handed over once you approve and pay.</p>
+      </details>
+      <details>
+        <summary>Do I need my own web address?</summary>
+        <p>It's recommended. A web address like yourbusiness.com usually costs about $10 to $15 a year, paid directly to the company you buy it from, so you own it. I'll help you set it up.</p>
+      </details>
+      <details>
+        <summary>What do you need from me?</summary>
+        <p>Your business name, what you offer, your hours, how customers should contact you, and any photos or logo you'd like to use.</p>
+      </details>
+      <details>
+        <summary>Can I make changes later?</summary>
+        <p>Yes. Email me what you'd like to update and we'll work it out.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Want to see what your site could look like?</h2>
+    <p>Email me your business name and what you do. I'll send back a free preview draft of your design, no strings attached.</p>
+    <a class="btn btn-main" href="mailto:messchermarketstudio@gmail.com?subject=Free%20website%20preview">Email me for a free preview</a>
+    <span class="email">Or write to <a href="mailto:messchermarketstudio@gmail.com">messchermarketstudio@gmail.com</a></span>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> MesscherMarket Studio</span>
+    <span>Based in Myrtle Beach, SC. Working with small businesses across the US.</span>
+  </div>
+</footer>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+(function(){
+  var screens=[].slice.call(document.querySelectorAll('.screen'));
+  var buttons=[].slice.call(document.querySelectorAll('.picker button'));
+  var url=document.getElementById('url');
+  var cur=0,timer=null;
+  var still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function show(i){
+    cur=i;
+    screens.forEach(function(s,j){s.classList.toggle('on',j===i);s.setAttribute('aria-hidden',j===i?'false':'true');});
+    buttons.forEach(function(b,j){b.setAttribute('aria-pressed',j===i?'true':'false');});
+    url.textContent=screens[i].getAttribute('data-url');
+  }
+  function start(){if(!still){timer=setInterval(function(){show((cur+1)%screens.length);},4000);}}
+  buttons.forEach(function(b){b.addEventListener('click',function(){clearInterval(timer);show(+b.getAttribute('data-i'));});});
+  start();
+})();
+</script>
 </body>
 </html>
