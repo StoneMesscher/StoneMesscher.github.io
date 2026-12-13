@@ -10,8 +10,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Yellowtail&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --green:#1E5B3A; --green-dk:#143F28; --wood:#7A4A24; --wood-lt:#A86B38;
-  --gold:#F2C14E; --cream:#FBF3E1; --red:#C8372D; --ink:#1D1B16; --muted:#5E5547;
+  --green:#1B8FB0; --green-dk:#16437E; --wood:#7A4A24; --wood-lt:#A86B38;
+  --gold:#FFC93C; --cream:#FFF8EC; --red:#EE5A3C; --ink:#14233B; --muted:#5B6474;
+  --sun:#F7941D; --sea:#1BA8B8; --sand:#F7E9CC; --sign:#1E5B3A; --sign-dk:#143F28;
   --photo:"";
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -199,6 +200,63 @@ footer a{color:var(--gold)}
   .callbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:45;background:var(--green-dk);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
   .callbar a{padding:12px}
 }
+
+/* ===== beach theme ===== */
+body{background-color:var(--cream);background-image:radial-gradient(rgba(214,170,90,.13) 1px,transparent 1.4px);background-size:14px 14px}
+.wave{line-height:0;margin:-1px 0}
+.wave svg{display:block;width:100%;height:56px}
+.wave + section{padding-top:48px}
+section{position:relative}
+header.top{background:var(--green-dk);border-bottom:4px solid var(--sun)}
+.brand img{border-color:var(--sun)}
+.hero{background:linear-gradient(180deg,#2E86C9 0%,#3BA7D6 45%,#29B6C3 78%,#1BA8B8 100%);overflow:hidden;padding-bottom:110px}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:120px;background:
+  radial-gradient(60px 10px at 20% 30%,rgba(255,255,255,.28),transparent 70%),
+  radial-gradient(80px 10px at 65% 55%,rgba(255,255,255,.22),transparent 70%),
+  radial-gradient(50px 8px at 85% 20%,rgba(255,255,255,.25),transparent 70%);pointer-events:none}
+.hero .sun{position:absolute;width:520px;height:520px;border-radius:50%;left:-140px;top:-180px;
+  background:radial-gradient(circle,#FFE48A 0 28%,rgba(255,201,60,.55) 42%,rgba(247,148,29,0) 68%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.sign{background:var(--sign-dk)}
+.sign .bg{color:var(--cream)}
+.sign h1{text-shadow:3px 3px 0 #C8372D}
+.hero p.tag{color:#fff;text-shadow:0 1px 2px rgba(0,40,80,.35)}
+.btn-gold{background:var(--gold)}
+.btn-gold:hover{background:#FFD866}
+.btn-line{border-color:#fff;color:#fff}
+.hero-photo{border:6px solid #fff;box-shadow:0 22px 40px rgba(10,50,90,.35)}
+.strip{background:var(--sun);color:var(--ink)}
+.strip .dot{background:#18794E}
+h2{color:var(--green-dk)}
+h2::after{content:"";display:block;width:84px;height:10px;margin-top:10px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 84 10'%3E%3Cpath d='M0 5 Q 7 0 14 5 T 28 5 T 42 5 T 56 5 T 70 5 T 84 5' fill='none' stroke='%23F7941D' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat}
+.day{border-color:#F1DDB6;border-radius:16px}
+.day.today{background:linear-gradient(160deg,#1B8FB0,#16437E);border-color:transparent}
+.today-tag{background:var(--sun)}
+.hh{padding-top:56px}
+.board{background:rgba(22,67,126,.92);border-color:var(--sun)}
+.board h3{color:var(--gold)}
+.mcat{border-color:#F1DDB6;border-radius:16px}
+.mcat summary{color:var(--green-dk)}
+.mcat summary::after{color:var(--sun)}
+.mcat .row em{color:#C4620C}
+.menu-top .pic{border:5px solid #fff;box-shadow:0 8px 20px rgba(10,50,90,.12);border-radius:16px}
+.drinks{background:linear-gradient(180deg,var(--sea) 0%,#1A8FB0 100%)}
+.drinks .lede{opacity:.95}
+.dcard{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.28)}
+.fun{background:var(--green-dk)}
+.tile .cap{background:linear-gradient(0deg,rgba(14,40,80,.92),rgba(14,40,80,0))}
+.tile.plain{background:var(--sea)!important}
+.tile.plain:nth-of-type(4){background:var(--red)!important}
+.tile.plain:nth-of-type(5){background:var(--gold)!important}
+.tile.plain .cap h3{color:#fff!important}
+.tile.plain:nth-of-type(5) .cap h3{color:var(--green-dk)!important}
+.storefront,.map{border-color:#F1DDB6;border-radius:16px}
+.info dt{color:var(--green-dk)}
+.hours tr.now td{color:var(--sun)}
+footer{background:var(--ink)}
+.callbar{background:var(--green-dk);border-top:3px solid var(--sun)}
+@media (max-width:760px){.hero .sun{width:360px;height:360px;left:-120px;top:-120px}.wave svg{height:36px}.hero{padding-bottom:90px}}
 </style>
 </head>
 <body>
@@ -224,6 +282,7 @@ footer a{color:var(--gold)}
 
 <main id="top">
 <section class="hero" aria-label="Welcome">
+  <div class="sun" aria-hidden="true"></div>
   <div class="wrap">
     <div>
       <div class="sign">
@@ -241,6 +300,7 @@ footer a{color:var(--gold)}
   </div>
 </section>
 
+<div class="wave" aria-hidden="true" style="background:transparent;margin-top:-62px;position:relative;z-index:2"><svg viewBox="0 0 1440 64" preserveAspectRatio="none"><path fill="var(--sun)" d="M0,32 C180,64 360,0 540,24 C720,48 900,64 1080,36 C1260,8 1350,20 1440,28 L1440,64 L0,64 Z"/></svg></div>
 <div class="strip">
   <div class="wrap">
     <span id="openNow"><span class="dot"></span>Open daily from 11:30 AM</span>
@@ -265,6 +325,7 @@ footer a{color:var(--gold)}
   </div>
 </section>
 
+<div class="wave" aria-hidden="true" style="background:var(--cream)"><svg viewBox="0 0 1440 64" preserveAspectRatio="none"><path fill="var(--wood)" d="M0,32 C180,64 360,0 540,24 C720,48 900,64 1080,36 C1260,8 1350,20 1440,28 L1440,64 L0,64 Z"/></svg></div>
 <section class="hh" aria-labelledby="hhTitle">
   <div class="wrap">
     <div>
@@ -280,6 +341,7 @@ footer a{color:var(--gold)}
   </div>
 </section>
 
+<div class="wave" aria-hidden="true" style="background:var(--cream)"><svg viewBox="0 0 1440 64" preserveAspectRatio="none" style="transform:scaleY(-1)"><path fill="var(--wood)" d="M0,32 C180,64 360,0 540,24 C720,48 900,64 1080,36 C1260,8 1350,20 1440,28 L1440,64 L0,64 Z"/></svg></div>
 <section id="menu">
   <div class="wrap">
     <h2>What's cooking</h2>
@@ -295,6 +357,7 @@ footer a{color:var(--gold)}
   </div>
 </section>
 
+<div class="wave" aria-hidden="true" style="background:var(--cream)"><svg viewBox="0 0 1440 64" preserveAspectRatio="none"><path fill="var(--sea)" d="M0,32 C180,64 360,0 540,24 C720,48 900,64 1080,36 C1260,8 1350,20 1440,28 L1440,64 L0,64 Z"/></svg></div>
 <section class="drinks" id="drinks">
   <div class="wrap">
     <h2>Drinks with a beach attitude</h2>
@@ -321,6 +384,7 @@ footer a{color:var(--gold)}
     <p class="also" style="color:var(--cream);opacity:.8">Please drink responsibly.</p>
   </div>
 </section>
+<div class="wave" aria-hidden="true" style="background:var(--sea)"><svg viewBox="0 0 1440 64" preserveAspectRatio="none"><path fill="var(--green-dk)" d="M0,32 C180,64 360,0 540,24 C720,48 900,64 1080,36 C1260,8 1350,20 1440,28 L1440,64 L0,64 Z"/></svg></div>
 <section class="fun" id="fun">
   <div class="wrap">
     <h2>Stay for a while</h2>
@@ -339,6 +403,7 @@ footer a{color:var(--gold)}
   </div>
 </section>
 
+<div class="wave" aria-hidden="true" style="background:var(--cream)"><svg viewBox="0 0 1440 64" preserveAspectRatio="none" style="transform:scaleY(-1)"><path fill="var(--green-dk)" d="M0,32 C180,64 360,0 540,24 C720,48 900,64 1080,36 C1260,8 1350,20 1440,28 L1440,64 L0,64 Z"/></svg></div>
 <section class="visit" id="visit">
   <div class="wrap">
     <div class="info">
@@ -371,6 +436,7 @@ footer a{color:var(--gold)}
 </section>
 </main>
 
+<div class="wave" aria-hidden="true" style="background:var(--cream)"><svg viewBox="0 0 1440 64" preserveAspectRatio="none"><path fill="var(--ink)" d="M0,32 C180,64 360,0 540,24 C720,48 900,64 1080,36 C1260,8 1350,20 1440,28 L1440,64 L0,64 Z"/></svg></div>
 <footer>
   <div class="wrap">
     <span>© Harry The Hats · 351 Lake Arrowhead Rd, Myrtle Beach, SC</span>
