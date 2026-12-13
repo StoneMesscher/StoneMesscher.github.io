@@ -72,23 +72,21 @@ p{margin:0}
 .s-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .s-row div{border-radius:8px;padding:10px;font-size:12px;font-weight:600}
 .s-call{align-self:flex-start;border-radius:6px;padding:8px 12px;font-size:13px;font-weight:700}
-/* sample 1: lawn care */
-.lawn .s-hero{background:#1F4D2E;color:#F1F6EE}
+/* sample photos: Pexels, free to use (pexels.com/license) */
+.s-hero{background-size:cover;background-position:center}
+.lawn .s-hero{background-image:linear-gradient(0deg,rgba(10,30,15,.82),rgba(10,30,15,.15)),url("https://images.pexels.com/photos/4162016/pexels-photo-4162016.jpeg?auto=compress&cs=tinysrgb&w=900");background-color:#1F4D2E;color:#FFFFFF}
 .lawn .s-row div{background:#E6F1E9;color:#1F4D2E}
 .lawn .s-call{background:#E9B44C;color:#2B1D00}
-/* sample 2: cleaning */
 .clean{background:#F7F9FF}
-.clean .s-hero{background:#3D6FD8;color:#FFFFFF}
+.clean .s-hero{background-image:linear-gradient(0deg,rgba(20,30,70,.85),rgba(20,30,70,.15)),url("https://images.pexels.com/photos/6195949/pexels-photo-6195949.jpeg?auto=compress&cs=tinysrgb&w=900");background-color:#3D6FD8;color:#FFFFFF}
 .clean .s-row div{background:#E8EEFB;color:#1B2340}
 .clean .s-call{background:#1B2340;color:#FFFFFF}
-/* sample 3: pressure washing */
 .wash{background:#0F2233;color:#F2F7FA}
-.wash .s-hero{background:linear-gradient(90deg,#1C7FB6 50%,#123B57 50%);color:#FFFFFF}
+.wash .s-hero{background-image:linear-gradient(0deg,rgba(8,25,40,.88),rgba(8,25,40,.2)),url("https://images.pexels.com/photos/14965464/pexels-photo-14965464.jpeg?auto=compress&cs=tinysrgb&w=900");background-color:#1C7FB6;color:#FFFFFF}
 .wash .s-row div{background:#17344B;color:#E3F1F8}
 .wash .s-call{background:#F5C243;color:#0F2233}
-/* sample 4: handyman */
 .handy{background:#FBF6F1}
-.handy .s-hero{background:#C1621F;color:#FFF8F2}
+.handy .s-hero{background-image:linear-gradient(0deg,rgba(45,25,10,.85),rgba(45,25,10,.15)),url("https://images.pexels.com/photos/7285924/pexels-photo-7285924.jpeg?auto=compress&cs=tinysrgb&w=900");background-color:#C1621F;color:#FFF8F2}
 .handy .s-row div{background:#F6E9DE;color:#5A3212}
 .handy .s-call{background:#2A1F14;color:#FFF8F2}
 .picker{display:flex;flex-wrap:wrap;gap:8px;padding:12px 14px;border-top:2px solid var(--ink);background:var(--paper)}
