@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Harry The Hats · Bar &amp; Grill · Myrtle Beach (Draft preview)</title>
+<title>Harry The Hats · Bar &amp; Grill · Myrtle Beach (Sample design)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Yellowtail&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -27,6 +27,7 @@ h2{font-size:clamp(30px,4.4vw,44px);color:var(--green-dk)}
 .lede{color:var(--muted);max-width:56ch;margin-top:10px}
 
 /* draft protection */
+.draft-bar a{color:#fff;text-decoration:underline}
 .draft-bar{position:sticky;top:0;z-index:50;background:var(--red);color:#fff;text-align:center;font-size:14px;font-weight:600;padding:7px 12px}
 .watermark{position:fixed;inset:0;pointer-events:none;z-index:40;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .watermark span{transform:rotate(-24deg);font-family:"Alfa Slab One",serif;font-size:clamp(60px,13vw,170px);color:rgba(200,55,45,.10);white-space:nowrap;letter-spacing:.04em}
@@ -140,6 +141,37 @@ footer{background:var(--ink);color:#CFC6B4;padding:34px 0 90px;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 footer a{color:var(--gold)}
 
+
+/* full menu */
+.menu-top{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+.menu-top .pic{aspect-ratio:16/9;border-radius:14px;background:#ddd center/cover}
+.menu-list{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px;align-items:start}
+.mcat{background:#fff;border:2px solid #E9DEC6;border-radius:14px;padding:4px 20px}
+.mcat summary{font-family:"Alfa Slab One",serif;font-size:22px;color:var(--green-dk);padding:14px 0;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.mcat summary::-webkit-details-marker{display:none}
+.mcat summary::after{content:"+";font-family:Barlow,sans-serif;font-weight:700;font-size:26px;color:var(--red)}
+.mcat[open] summary::after{content:"–"}
+.mcat ul{list-style:none;padding-bottom:12px}
+.mcat li{padding:8px 0;border-top:1px solid #F0E7D3}
+.mcat .row{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.mcat .row b{font-weight:700}
+.mcat .row em{font-style:normal;font-weight:700;color:var(--wood);white-space:nowrap;font-size:15px}
+.mcat li span{display:block;font-size:14px;color:var(--muted)}
+.also{font-size:14px}
+/* drinks */
+.drinks{background:#1B3A5C;color:var(--cream)}
+.drinks h2{color:var(--gold)}
+.drinks .lede{color:var(--cream);opacity:.85}
+.dgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.dcard{background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.15);border-radius:14px;padding:20px 22px}
+.dcard h3{color:var(--gold);font-size:21px;margin-bottom:6px}
+.dcard ul{list-style:none}
+.dcard li{padding:7px 0;border-top:1px solid rgba(255,255,255,.12)}
+.dcard li:first-child{border-top:0}
+.dcard li b{display:block}
+.dcard li span{font-size:14px;opacity:.8}
+@media (max-width:760px){.menu-list,.dgrid{grid-template-columns:1fr}.menu-top .pic:nth-child(2){display:none}.menu-top{grid-template-columns:1fr}.mcat .row{flex-wrap:wrap}.mcat .row em{white-space:normal}}
+
 /* mobile call bar */
 .callbar{display:none}
 
@@ -171,8 +203,7 @@ footer a{color:var(--gold)}
 </head>
 <body>
 
-<div class="draft-bar">Draft preview by MesscherMarket Studio. Not a finished or licensed website.</div>
-<div class="watermark" aria-hidden="true"><span>DRAFT PREVIEW</span></div>
+<div class="draft-bar">Sample design by <a href="https://stonemesscher.github.io/">MesscherMarket Studio</a>, shown with permission. For the official site, visit <a href="https://www.harrythehats.com/">harrythehats.com</a>.</div>
 
 <header class="top">
   <div class="wrap">
@@ -183,6 +214,7 @@ footer a{color:var(--gold)}
     <nav aria-label="Main">
       <a href="#specials">Specials</a>
       <a href="#menu">Menu</a>
+      <a href="#drinks">Drinks</a>
       <a href="#fun">Game room</a>
       <a href="#visit">Find us</a>
       <a class="btn btn-gold" href="tel:+18434499019">Call<span class="num"> 843-449-9019</span></a>
@@ -251,37 +283,44 @@ footer a{color:var(--gold)}
 <section id="menu">
   <div class="wrap">
     <h2>What's cooking</h2>
-    <p class="lede">American fun food made in-house: big burgers, wings in eight flavors, pizza, seafood and steaks.</p>
-    <div class="menu-grid">
-      <article class="mcard">
-        <div class="pic" style="background-image:url('https://images.pexels.com/photos/31228748/pexels-photo-31228748.jpeg?auto=compress&cs=tinysrgb&w=700')"></div>
-        <div class="body"><h3>Starters &amp; dips</h3><ul>
-          <li><b>Wings</b><span>Hot, mild, BBQ, butter-n-garlic, teriyaki, hotyaki and more</span></li>
-          <li><b>Maryland-style crab dip</b><span>A beach favorite with parmesan pita chips</span></li>
-          <li><b>Stuffed banana peppers</b><span>Italian sausage, homemade meat sauce and cheese</span></li>
-        </ul></div>
-      </article>
-      <article class="mcard">
-        <div class="pic" style="background-image:url('https://images.pexels.com/photos/9268664/pexels-photo-9268664.jpeg?auto=compress&cs=tinysrgb&w=700');background-position:center 30%"></div>
-        <div class="body"><h3>Burgers &amp; sandwiches</h3><ul>
-          <li><b>Big Dog Burger</b><span>8 oz Angus with ham, bacon and provolone</span></li>
-          <li><b>Roethlis Berger</b><span>Hot sausage and Philly meat with peppers and onions</span></li>
-          <li><b>Home-style pot roast sandwich</b><span>So tender it melts in your mouth</span></li>
-        </ul></div>
-      </article>
-      <article class="mcard">
-        <div class="pic" style="background:var(--green) url('https://www.harrythehats.com/HarrytheHatslogo2_small.jpg') center/contain no-repeat;background-color:#fff"></div>
-        <div class="body"><h3>Dinners &amp; pizza</h3><ul>
-          <li><b>12 oz rib eye</b><span>Angus, grilled your way, with two sides</span></li>
-          <li><b>Surf &amp; turf</b><span>Rib eye and a lump crab cake</span></li>
-          <li><b>Pizza</b><span>Philly, taco, BBQ chicken, meat lover's and more</span></li>
-        </ul></div>
-      </article>
+    <p class="lede">Wings in 14 flavors, big Angus burgers, dips, pizza and more. Tap a section to open it.</p>
+    <div class="menu-top">
+      <div class="pic" style="background-image:url('https://images.pexels.com/photos/31228748/pexels-photo-31228748.jpeg?auto=compress&cs=tinysrgb&w=800')" role="img" aria-label="Chicken wing with dipping sauce"></div>
+      <div class="pic" style="background-image:url('https://images.pexels.com/photos/9268664/pexels-photo-9268664.jpeg?auto=compress&cs=tinysrgb&w=800');background-position:center 30%" role="img" aria-label="Cheeseburger and fries"></div>
     </div>
-    <p class="also">Also on the menu: salads, wraps, quesadillas, shrimp and grouper baskets, homemade soup every day, and dessert.</p>
+    <div class="menu-list">
+      <details class="mcat" open><summary>Appetizers</summary><ul><li><div class="row"><b>Combo Platter</b><em>$14.95</em></div><span>Spring rolls, cheese sticks, onion rings and chicken fingers with honey mustard, marinara, sweet Thai chili and ranch or bleu cheese</span></li><li><div class="row"><b>Bone-In Wings</b><em>6 for $7.95 · 12 for $13.95</em></div><span>Hot, mild, BBQ, honey mustard, honey BBQ, teriyaki, hotyaki, sweet Thai chili, garlic parm, Cajun, honey sriracha, lemon pepper, Old Bay or season salt</span></li><li><div class="row"><b>Stuffed Banana Peppers</b><em>$8.95</em></div><span>Hot banana peppers stuffed with spicy sausage, topped with sauce and mozzarella, with garlic bread</span></li><li><div class="row"><b>Loaded Nachos</b><em>$9.50</em></div><span>Taco meat, cheese, jalapeños, tomatoes and onions with salsa and sour cream</span></li><li><div class="row"><b>Loaded Fries or Tots</b><em>$7.95</em></div><span>Cheese, bacon and sour cream</span></li><li><div class="row"><b>Chicken Fingers</b><em>$7.95</em></div><span>Toss in any wing sauce for $1 more</span></li><li><div class="row"><b>Fried Butterfly Shrimp</b><em>$8.95</em></div><span>With cocktail sauce</span></li><li><div class="row"><b>Fried Mozzarella</b><em>$7.95</em></div><span>With marinara</span></li><li><div class="row"><b>Pickle Chips</b><em>$7.95</em></div><span>Hand-battered, with homemade ranch</span></li><li><div class="row"><b>Spring Rolls</b><em>$5.95</em></div><span>With sweet Thai chili sauce</span></li></ul></details><details class="mcat" open><summary>Harry's Dips</summary><ul><li><div class="row"><b>Buffalo Chicken Dip</b><em>$9.95</em></div></li><li><div class="row"><b>Harry's Crab Dip</b><em>$9.95</em></div></li><li><div class="row"><b>Queso Sausage Dip</b><em>$9.95</em></div></li><li><div class="row"><b>Jalapeño Cheddar Dip</b><em>$9.95</em></div></li><li><div class="row"><b>Chips and Salsa</b><em>$6.95</em></div><span>All dips served with tortilla chips</span></li></ul></details><details class="mcat"><summary>Burgers</summary><ul><li><div class="row"><b>Jules Angus Burger</b><em>$8.95</em></div><span>Lettuce, tomato and onion</span></li><li><div class="row"><b>Black N Blue Harry</b><em>$9.95</em></div><span>Blackened and drizzled with bleu cheese dressing</span></li><li><div class="row"><b>Soy Boy Swiss</b><em>$9.95</em></div><span>Sautéed mushrooms, onions and melted Swiss</span></li><li><div class="row"><b>TV Man Bacon Jalapeño Cheddar</b><em>$10.95</em></div><span>Bacon, jalapeños and cheddar</span></li><li><div class="row"><b>Saylor's Royal Burger</b><em>$10.95</em></div><span>American cheese, crispy bacon and a fried egg</span></li><li><div class="row"><b>Easton's Hot and Cheesy</b><em>$10.95</em></div><span>Mozzarella sticks and marinara on top</span></li></ul></details><details class="mcat"><summary>Sandwiches & Paninis</summary><ul><li><div class="row"><b>Chicken Sandwich</b><em>$8.95</em></div><span>Grilled, blackened or crispy</span></li><li><div class="row"><b>Steak or Chicken Philly</b><em>$9.95</em></div><span>Onions, mushrooms, peppers and mozzarella</span></li><li><div class="row"><b>Stone's Triple Stacker</b><em>$10.95</em></div><span>Ham, turkey, bacon, American and Swiss</span></li><li><div class="row"><b>Crispy Fish Sandwich</b><em>$8.95</em></div></li><li><div class="row"><b>Open Faced Steak</b><em>$11.95</em></div><span>Over roasted garlic bread with au jus</span></li><li><div class="row"><b>BLT</b><em>$7.50</em></div></li><li><div class="row"><b>Reuben</b><em>$9.95</em></div><span>Corned beef or turkey on grilled rye</span></li><li><div class="row"><b>French Dip Panini</b><em>$10.95</em></div><span>Thin-sliced steak, grilled onions, horseradish mayo and provolone</span></li><li><div class="row"><b>Turkey Melt Panini</b><em>$9.95</em></div></li><li><div class="row"><b>Chicken Pesto Panini</b><em>$9.95</em></div></li></ul></details><details class="mcat"><summary>Soups & Salads</summary><ul><li><div class="row"><b>Homemade Soup</b><em>Cup $3.50 · Bowl $4.95</em></div><span>Ask your server what's on today</span></li><li><div class="row"><b>Garden Salad</b><em>$7.95</em></div><span>Add chicken $4, steak or fried shrimp $6</span></li><li><div class="row"><b>Classic Caesar</b><em>$7.95</em></div></li><li><div class="row"><b>Chef Salad</b><em>$10.95</em></div></li><li><div class="row"><b>Chicken Salad</b><em>$12.95</em></div><span>Grilled, fried, Cajun or buffalo</span></li><li><div class="row"><b>Taco Salad</b><em>$12.95</em></div><span>In a crispy edible bowl</span></li><li><div class="row"><b>New York Salad</b><em>$13.95</em></div><span>NY strip cooked to order</span></li></ul></details><details class="mcat"><summary>Quesadillas</summary><ul><li><div class="row"><b>Chicken</b><em>$10.95</em></div></li><li><div class="row"><b>Steak</b><em>$10.95</em></div></li><li><div class="row"><b>Reuben</b><em>$9.95</em></div></li><li><div class="row"><b>Veggie</b><em>$7.95</em></div></li><li><div class="row"><b>Cheese</b><em>$6.95</em></div></li></ul></details><details class="mcat"><summary>Pizza</summary><ul><li><div class="row"><b>Specialty pizzas</b><em>Small $10.95 · Large $16.95</em></div><span>Buffalo chicken, BBQ chicken, meat lovers, white, veggie (supreme large $17.95)</span></li><li><div class="row"><b>Build your own, large 16"</b><em>$11.95 + $1.50 a topping</em></div><span>8 slices</span></li><li><div class="row"><b>Build your own, small 12"</b><em>$7.95 + $1 a topping</em></div><span>6 slices</span></li></ul></details><details class="mcat"><summary>Sides & Kids</summary><ul><li><div class="row"><b>Sides</b><em>$3.50</em></div><span>Fries, sweet potato fries, tots, onion rings, hush puppies or side salad</span></li><li><div class="row"><b>Kids meals (12 & under)</b><em>$5.95</em></div><span>Cheese pizza bread, grilled cheese, chicken tenders or chicken quesadilla, with tots</span></li></ul></details>
+    </div>
+    <p class="also">All burgers come with fries. Add fries to a sandwich for $1.95. Extra sauces, dressings and small sides cost extra. Prices shown are cash prices; a 3.9% service charge applies to card payments. No separate checks for parties of 6 or more.</p>
   </div>
 </section>
 
+<section class="drinks" id="drinks">
+  <div class="wrap">
+    <h2>Drinks with a beach attitude</h2>
+    <p class="lede">A full bar plus house cocktails, frozen drinks and buckets to share.</p>
+    <div class="dgrid">
+      <div class="dcard"><h3>Cool cocktails</h3><ul>
+        <li><b>Lime in the Coconut</b><span>Don Q rum, lime vodka, pineapple, sour and lime</span></li>
+        <li><b>Beach Please</b><span>Peach vodka, cranberry and orange juice</span></li>
+        <li><b>Harry's Lemonade</b><span>Tito's, sour, lemon-lime soda and blue curaçao</span></li>
+        <li><b>Harry Bloody Mary</b><span>Tito's and our signature mix</span></li>
+      </ul></div>
+      <div class="dcard"><h3>Frozen Harry's</h3><ul>
+        <li><b>Peanut Butter Mudslide</b><span>Skrewball, cream and Kahlúa</span></li>
+        <li><b>Daiquiris</b><span>Strawberry, banana, mango or piña colada</span></li>
+        <li><b>Frozen Margaritas</b><span>Original, strawberry, banana or mango</span></li>
+      </ul></div>
+      <div class="dcard"><h3>Buckets &amp; mules</h3><ul>
+        <li><b>Surrender the Booty</b><span>Coconut and pineapple rums, melon liqueur</span></li>
+        <li><b>Show Me the Melons</b><span>Watermelon rum and cranberry</span></li>
+        <li><b>Caribbean Saylor</b><span>Coconut and mango rums, topped with Kraken</span></li>
+        <li><b>Mules</b><span>Vodka, tequila or bourbon</span></li>
+      </ul></div>
+    </div>
+    <p class="also" style="color:var(--cream);opacity:.8">Please drink responsibly.</p>
+  </div>
+</section>
 <section class="fun" id="fun">
   <div class="wrap">
     <h2>Stay for a while</h2>
@@ -335,7 +374,7 @@ footer a{color:var(--gold)}
 <footer>
   <div class="wrap">
     <span>© Harry The Hats · 351 Lake Arrowhead Rd, Myrtle Beach, SC</span>
-    <span>Website by MesscherMarket Studio · Draft preview</span>
+    <span>Sample design by <a href="https://stonemesscher.github.io/">MesscherMarket Studio</a></span>
   </div>
 </footer>
 
