@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Harry The Hats · Bar &amp; Grill · Myrtle Beach (Draft preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Yellowtail&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#1E5B3A; --green-dk:#143F28; --wood:#7A4A24; --wood-lt:#A86B38;
+  --gold:#F2C14E; --cream:#FBF3E1; --red:#C8372D; --ink:#1D1B16; --muted:#5E5547;
+  --photo:"";
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:Barlow,system-ui,sans-serif;font-size:17px;line-height:1.55;color:var(--ink);background:var(--cream)}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:"Alfa Slab One",Georgia,serif;font-weight:400;line-height:1.1}
+h2{font-size:clamp(30px,4.4vw,44px);color:var(--green-dk)}
+.lede{color:var(--muted);max-width:56ch;margin-top:10px}
+
+/* draft protection */
+.draft-bar{position:sticky;top:0;z-index:50;background:var(--red);color:#fff;text-align:center;font-size:14px;font-weight:600;padding:7px 12px}
+.watermark{position:fixed;inset:0;pointer-events:none;z-index:40;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.watermark span{transform:rotate(-24deg);font-family:"Alfa Slab One",serif;font-size:clamp(60px,13vw,170px);color:rgba(200,55,45,.10);white-space:nowrap;letter-spacing:.04em}
+
+/* header */
+header.top{background:var(--green-dk);color:var(--cream)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:52px;height:56px;object-fit:cover;border-radius:6px;border:2px solid var(--gold);background:#fff}
+.brand b{font-family:"Alfa Slab One",serif;font-weight:400;font-size:20px;letter-spacing:.02em}
+.brand small{display:block;font-size:13px;opacity:.8}
+header nav{display:flex;align-items:center;gap:22px;font-weight:600;font-size:15px}
+header nav a{text-decoration:none}
+header nav a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;text-decoration:none;border-radius:10px;padding:13px 20px;font-size:16px;border:2px solid transparent}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{background:#FFD36B}
+.btn-line{border-color:var(--cream);color:var(--cream)}
+.btn-line:hover{background:rgba(255,255,255,.08)}
+header nav a.btn{color:var(--ink)}
+
+/* hero */
+.hero{background:var(--green);color:var(--cream);padding:46px 0 60px;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.sign{background:var(--green-dk);border:12px solid var(--wood);outline:3px solid var(--wood-lt);outline-offset:-18px;border-radius:6px;padding:30px 30px 26px;box-shadow:0 18px 0 -6px rgba(0,0,0,.25);text-align:center}
+.sign .harry{font-family:Yellowtail,cursive;font-size:clamp(40px,5.4vw,60px);color:var(--cream);line-height:1;display:block;transform:rotate(-4deg)}
+.sign h1{font-size:clamp(48px,7.6vw,92px);color:var(--gold);letter-spacing:.02em;text-shadow:3px 3px 0 var(--red)}
+.sign .bg{font-family:"Alfa Slab One",serif;font-size:clamp(20px,2.6vw,30px);color:var(--cream);display:block;margin-top:2px}
+.hero p.tag{font-size:19px;margin:26px 0 22px;max-width:46ch}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero-photo{border-radius:14px;overflow:hidden;border:4px solid var(--cream);transform:rotate(1.5deg);box-shadow:0 20px 40px rgba(0,0,0,.3);aspect-ratio:4/5;background:var(--green-dk) center/cover;background-image:url("https://images.pexels.com/photos/41557136/pexels-photo-41557136.jpeg?auto=compress&cs=tinysrgb&w=1000")}
+
+/* open-now strip */
+.strip{background:var(--gold);color:var(--ink)}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:8px 34px;justify-content:center;padding-top:14px;padding-bottom:14px;font-weight:600}
+.strip strong{font-weight:700}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--green);margin-right:7px;vertical-align:1px}
+
+section{padding:74px 0}
+
+/* specials */
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:30px}
+.day{background:#fff;border:2px solid #E9DEC6;border-radius:12px;padding:16px 14px}
+.day h3{font-size:17px;color:var(--green-dk)}
+.day .when{font-size:13px;color:var(--muted);margin:2px 0 8px}
+.day ul{list-style:none;font-size:15px}
+.day li{padding:3px 0;border-top:1px dashed #E9DEC6}
+.day li:first-child{border-top:0}
+.day.today{background:var(--green);border-color:var(--green);color:var(--cream)}
+.day.today h3{color:var(--gold)}
+.day.today .when{color:var(--cream);opacity:.85}
+.day.today li{border-color:rgba(255,255,255,.25)}
+.today-tag{display:none;font-size:12px;font-weight:700;background:var(--red);color:#fff;border-radius:6px;padding:1px 7px;margin-left:6px;vertical-align:2px;font-family:Barlow,sans-serif}
+.day.today .today-tag{display:inline-block}
+
+/* happy hour */
+.hh{background:var(--wood);color:var(--cream);background-image:repeating-linear-gradient(90deg,rgba(0,0,0,.06) 0 2px,transparent 2px 46px)}
+.hh .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.hh h2{color:var(--gold)}
+.hh .time{font-family:"Alfa Slab One",serif;font-size:26px;margin-top:8px}
+.board{background:var(--green-dk);border-radius:12px;padding:24px 26px;border:3px solid var(--wood-lt)}
+.board h3{font-size:20px;color:var(--gold);margin-bottom:8px}
+.board ul{list-style:none;columns:2;column-gap:24px}
+.board li{padding:4px 0;break-inside:avoid}
+.board + .board{margin-top:16px}
+.fine{font-size:14px;opacity:.85;margin-top:14px}
+
+/* menu */
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.mcard{background:#fff;border-radius:14px;overflow:hidden;border:2px solid #E9DEC6}
+.mcard .pic{aspect-ratio:16/10;background:#ddd center/cover}
+.mcard .body{padding:18px 20px 20px}
+.mcard h3{font-size:22px;color:var(--green-dk)}
+.mcard ul{list-style:none;margin-top:8px}
+.mcard li{padding:5px 0;border-top:1px solid #F0E7D3}
+.mcard li:first-child{border-top:0}
+.mcard li b{display:block;font-weight:700}
+.mcard li span{font-size:14px;color:var(--muted)}
+.also{margin-top:22px;color:var(--muted)}
+
+/* fun */
+.fun{background:var(--green-dk);color:var(--cream)}
+.fun h2{color:var(--gold)}
+.fun .lede{color:var(--cream);opacity:.85}
+.fun-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:auto auto;gap:16px;margin-top:30px}
+.tile{border-radius:14px;overflow:hidden;position:relative;min-height:220px;background:var(--green) center/cover;display:flex;align-items:flex-end}
+.tile .cap{position:relative;padding:18px 20px;width:100%;background:linear-gradient(0deg,rgba(10,30,18,.92),rgba(10,30,18,0))}
+.tile h3{font-size:22px;color:var(--gold)}
+.tile p{font-size:15px}
+.tile.big{grid-row:span 2;min-height:460px}
+.tile.plain{background:var(--wood);align-items:stretch}
+.tile.plain .cap{background:none;display:flex;flex-direction:column;justify-content:center}
+
+/* visit */
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.storefront{border-radius:14px;overflow:hidden;border:2px solid #E9DEC6;margin-top:22px}
+.storefront img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.storefront figcaption{font-size:14px;color:var(--muted);padding:10px 14px;background:#fff}
+.info dl{margin-top:22px}
+.info dt{font-weight:700;color:var(--green-dk);margin-top:16px}
+.info dd a{font-weight:600}
+.hours{width:100%;border-collapse:collapse;margin-top:6px;font-size:16px}
+.hours td{padding:6px 0;border-top:1px solid #E9DEC6}
+.hours td:last-child{text-align:right}
+.hours tr.now td{font-weight:700;color:var(--green)}
+.map{border-radius:14px;overflow:hidden;border:2px solid #E9DEC6;min-height:320px;height:100%}
+.map iframe{width:100%;height:100%;min-height:320px;border:0;display:block}
+
+footer{background:var(--ink);color:#CFC6B4;padding:34px 0 90px;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:var(--gold)}
+
+/* mobile call bar */
+.callbar{display:none}
+
+@media (max-width:980px){
+  .days{grid-template-columns:repeat(2,1fr)}
+  .menu-grid{grid-template-columns:1fr 1fr}
+  .fun-grid{grid-template-columns:1fr 1fr}
+  .tile.big{grid-row:auto;grid-column:span 2;min-height:300px}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  header nav a:not(.btn){display:none}
+  .hero{padding:30px 0 44px}
+  .hero .wrap,.hh .wrap,.visit .wrap{grid-template-columns:1fr}
+  .hero-photo{aspect-ratio:4/3;transform:none}
+  .sign{border-width:9px;padding:22px 18px}
+  section{padding:56px 0}
+  .menu-grid{grid-template-columns:1fr}
+  .board ul{columns:1}
+  .fun-grid{grid-template-columns:1fr}
+  .tile.big{grid-column:auto}
+  .callbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:45;background:var(--green-dk);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+  .callbar a{padding:12px}
+}
+</style>
+</head>
+<body>
+
+<div class="draft-bar">Draft preview by MesscherMarket Studio. Not a finished or licensed website.</div>
+<div class="watermark" aria-hidden="true"><span>DRAFT PREVIEW</span></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <img src="https://www.harrythehats.com/HarrytheHatslogo2_small.jpg" alt="Harry The Hats logo">
+      <span><b>Harry The Hats</b><small>Bar &amp; Grill · Restaurant Row</small></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#specials">Specials</a>
+      <a href="#menu">Menu</a>
+      <a href="#fun">Game room</a>
+      <a href="#visit">Find us</a>
+      <a class="btn btn-gold" href="tel:+18434499019">Call 843-449-9019</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-label="Welcome">
+  <div class="wrap">
+    <div>
+      <div class="sign">
+        <span class="harry">Harry</span>
+        <h1>THE HATS</h1>
+        <span class="bg">Bar &amp; Grill</span>
+      </div>
+      <p class="tag">Burgers, wings, cold drinks, pool tables and karaoke, just off Restaurant Row. Almost World Famous for over 20 years.</p>
+      <div class="ctas">
+        <a class="btn btn-gold" href="#specials">See tonight's specials</a>
+        <a class="btn btn-line" href="#menu">View the menu</a>
+      </div>
+    </div>
+    <div class="hero-photo" role="img" aria-label="Wings, fries and a cold beer"></div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <span id="openNow"><span class="dot"></span>Open daily from 11:30 AM</span>
+    <span><strong>Happy hour</strong> Mon–Fri, 4–7 PM</span>
+    <span>Kitchen open late</span>
+  </div>
+</div>
+
+<section id="specials">
+  <div class="wrap">
+    <h2>Something going on every night</h2>
+    <p class="lede">Daily specials start at 4 PM. Today's is highlighted.</p>
+    <div class="days" id="days">
+      <div class="day" data-d="0"><h3>Sunday Funday<span class="today-tag">Today</span></h3><p class="when">Sunday</p><ul><li>Bloody Mary bar</li><li>Steamed shrimp baskets</li><li>Long Island iced teas</li></ul></div>
+      <div class="day" data-d="1"><h3>Manic Monday<span class="today-tag">Today</span></h3><p class="when">Monday</p><ul><li>Small 1-topping pizza</li><li>Buckets of beer</li></ul></div>
+      <div class="day" data-d="2"><h3>Texas Tuesday<span class="today-tag">Today</span></h3><p class="when">Tuesday</p><ul><li>Margaritas</li><li>Chicken quesadillas</li><li>Coronas</li><li>Tacos</li></ul></div>
+      <div class="day" data-d="3"><h3>Wacky Wednesday<span class="today-tag">Today</span></h3><p class="when">Wednesday</p><ul><li>Well drinks</li><li>Slider baskets</li></ul></div>
+      <div class="day" data-d="4"><h3>Wing Thursday<span class="today-tag">Today</span></h3><p class="when">Thursday</p><ul><li>Wings, any flavor</li><li>Beer pitchers</li></ul></div>
+      <div class="day" data-d="5"><h3>Martini Night<span class="today-tag">Today</span></h3><p class="when">Friday</p><ul><li>Martinis</li><li>Prime rib dinner</li><li>Weekly dinner special</li></ul></div>
+      <div class="day" data-d="6"><h3>Super Saturday<span class="today-tag">Today</span></h3><p class="when">Saturday</p><ul><li>Daiquiris</li><li>Prime rib dinner</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="hh" aria-labelledby="hhTitle">
+  <div class="wrap">
+    <div>
+      <h2 id="hhTitle">Happy hour</h2>
+      <p class="time">Monday–Friday · 4–7 PM</p>
+      <p style="margin-top:14px;max-width:44ch">Cheap drinks and a $5 bar menu every weekday afternoon. Come straight from the beach or the golf course.</p>
+      <p class="fine">Dine-in only. Specials can change, so ask your server.</p>
+    </div>
+    <div>
+      <div class="board"><h3>Drinks</h3><ul><li>Domestic bottles &amp; drafts</li><li>Well drinks</li><li>House wines</li><li>Sangria</li></ul></div>
+      <div class="board"><h3>$5 menu</h3><ul><li>6 wings</li><li>5 mozzarella sticks</li><li>Banana pepper rings</li><li>5 breaded shrimp</li><li>Nacho basket</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <h2>What's cooking</h2>
+    <p class="lede">American fun food made in-house: big burgers, wings in eight flavors, pizza, seafood and steaks.</p>
+    <div class="menu-grid">
+      <article class="mcard">
+        <div class="pic" style="background-image:url('https://images.pexels.com/photos/41557136/pexels-photo-41557136.jpeg?auto=compress&cs=tinysrgb&w=700')"></div>
+        <div class="body"><h3>Starters &amp; dips</h3><ul>
+          <li><b>Wings</b><span>Hot, mild, BBQ, butter-n-garlic, teriyaki, hotyaki and more</span></li>
+          <li><b>Maryland-style crab dip</b><span>A beach favorite with parmesan pita chips</span></li>
+          <li><b>Stuffed banana peppers</b><span>Italian sausage, homemade meat sauce and cheese</span></li>
+        </ul></div>
+      </article>
+      <article class="mcard">
+        <div class="pic" style="background-image:url('https://images.pexels.com/photos/9268664/pexels-photo-9268664.jpeg?auto=compress&cs=tinysrgb&w=700');background-position:center 30%"></div>
+        <div class="body"><h3>Burgers &amp; sandwiches</h3><ul>
+          <li><b>Big Dog Burger</b><span>8 oz Angus with ham, bacon and provolone</span></li>
+          <li><b>Roethlis Berger</b><span>Hot sausage and Philly meat with peppers and onions</span></li>
+          <li><b>Home-style pot roast sandwich</b><span>So tender it melts in your mouth</span></li>
+        </ul></div>
+      </article>
+      <article class="mcard">
+        <div class="pic" style="background:var(--green) url('https://www.harrythehats.com/HarrytheHatslogo2_small.jpg') center/contain no-repeat;background-color:#fff"></div>
+        <div class="body"><h3>Dinners &amp; pizza</h3><ul>
+          <li><b>12 oz rib eye</b><span>Angus, grilled your way, with two sides</span></li>
+          <li><b>Surf &amp; turf</b><span>Rib eye and a lump crab cake</span></li>
+          <li><b>Pizza</b><span>Philly, taco, BBQ chicken, meat lover's and more</span></li>
+        </ul></div>
+      </article>
+    </div>
+    <p class="also">Also on the menu: salads, wraps, quesadillas, shrimp and grouper baskets, homemade soup every day, and dessert.</p>
+  </div>
+</section>
+
+<section class="fun" id="fun">
+  <div class="wrap">
+    <h2>Stay for a while</h2>
+    <p class="lede">Locals, golfers, snowbirds and vacationers all end up here.</p>
+    <div class="fun-grid">
+      <div class="tile big" style="background-image:url('https://images.pexels.com/photos/5055749/pexels-photo-5055749.jpeg?auto=compress&cs=tinysrgb&w=1000')">
+        <div class="cap"><h3>Game room</h3><p>Two pool tables, darts, foosball and the latest video games.</p></div>
+      </div>
+      <div class="tile" style="background-image:url('https://images.pexels.com/photos/30489716/pexels-photo-30489716.jpeg?auto=compress&cs=tinysrgb&w=800')">
+        <div class="cap"><h3>Karaoke nights</h3><p>Grab the mic every week.</p></div>
+      </div>
+      <div class="tile plain"><div class="cap"><h3>Heated deck</h3><p>Sit outside overlooking the pool. Smokers welcome out here too.</p></div></div>
+      <div class="tile plain" style="background:var(--red)"><div class="cap"><h3 style="color:var(--cream)">Game day</h3><p>Catch the game with a bucket of beer and a basket of wings.</p></div></div>
+      <div class="tile plain" style="background:var(--gold);color:var(--ink)"><div class="cap"><h3 style="color:var(--green-dk)">Bring the group</h3><p>Birthdays, golf trips and big crews are always welcome.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="info">
+      <h2>Come hang at Harry's</h2>
+      <p class="lede">We're in the Arcadian Dunes complex on Lake Arrowhead Road, just off Restaurant Row.</p>
+      <dl>
+        <dt>Address</dt><dd>351 Lake Arrowhead Rd, Myrtle Beach, SC 29572 · <a href="https://www.google.com/maps/dir/?api=1&destination=351+Lake+Arrowhead+Rd+Myrtle+Beach+SC+29572">Get directions</a></dd>
+        <dt>Phone</dt><dd><a href="tel:+18434499019">843-449-9019</a></dd>
+        <dt>Facebook</dt><dd><a href="https://www.facebook.com/Harry-The-Hats-155744514468692/">Daily updates on our Facebook page</a></dd>
+        <dt>Hours</dt>
+        <dd><table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>11:30 AM – 1 AM</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>11:30 AM – 1 AM</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>11:30 AM – 1 AM</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>11:30 AM – 1 AM</td></tr>
+          <tr data-d="5"><td>Friday</td><td>11:30 AM – 1 AM</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>11:30 AM – 1 AM</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>11:30 AM – Midnight</td></tr>
+        </table></dd>
+      </dl>
+      <figure class="storefront">
+        <img src="https://www.harrythehats.com/IMG_0037.JPG" alt="The front of Harry The Hats Bar and Grill with its green sign">
+        <figcaption>Look for the green sign.</figcaption>
+      </figure>
+    </div>
+    <div class="map">
+      <iframe title="Map to Harry The Hats" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Harry+The+Hats,+351+Lake+Arrowhead+Rd,+Myrtle+Beach,+SC+29572&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© Harry The Hats · 351 Lake Arrowhead Rd, Myrtle Beach, SC</span>
+    <span>Website by MesscherMarket Studio · Draft preview</span>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-gold" href="tel:+18434499019">Call</a>
+  <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&destination=351+Lake+Arrowhead+Rd+Myrtle+Beach+SC+29572">Directions</a>
+</div>
+
+<script>
+(function(){
+  // Use Myrtle Beach time so "today" and "open now" are right for visitors anywhere.
+  var parts = new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+  var get = function(t){ var p = parts.find(function(x){return x.type===t}); return p ? p.value : ''; };
+  var days = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  var d = days.indexOf(get('weekday'));
+  var mins = (parseInt(get('hour'),10)%24)*60 + parseInt(get('minute'),10);
+
+  var card = document.querySelector('.day[data-d="'+d+'"]'); if(card) card.classList.add('today');
+  var row = document.querySelector('#hours tr[data-d="'+d+'"]'); if(row) row.classList.add('now');
+
+  // Open 11:30 AM; closes 1 AM (Mon–Sat nights) or midnight (Sun night).
+  var prev = (d+6)%7;
+  var lateFromYesterday = mins < 60 && prev !== 0;   // after midnight, still open until 1 AM (not after Sunday)
+  var open = mins >= 690 || lateFromYesterday;
+  var closeText = (d===0) ? 'midnight' : '1 AM';
+  if(lateFromYesterday) closeText = '1 AM';
+  var el = document.getElementById('openNow');
+  el.innerHTML = open
+    ? '<span class="dot"></span><strong>Open now</strong> until ' + closeText
+    : '<span class="dot" style="background:var(--red)"></span><strong>Closed now</strong> · opens at 11:30 AM';
+})();
+</script>
+</body>
+</html>
