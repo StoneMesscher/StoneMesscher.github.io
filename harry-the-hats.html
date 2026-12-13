@@ -10,9 +10,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Yellowtail&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --green:#1B8FB0; --green-dk:#16437E; --wood:#7A4A24; --wood-lt:#A86B38;
-  --gold:#FFC93C; --cream:#FFF8EC; --red:#EE5A3C; --ink:#14233B; --muted:#5B6474;
-  --sun:#F7941D; --sea:#1BA8B8; --sand:#F7E9CC; --sign:#1E5B3A; --sign-dk:#143F28;
+  --green:#1F6FB5; --green-dk:#174F8C; --wood:#7A4A24; --wood-lt:#A86B38;
+  --gold:#FFFFFF; --cream:#FFFFFF; --red:#7A4A24; --ink:#14304F; --muted:#5A6878;
+  --sun:#43A05A; --sea:#2A80C6; --sand:#F4EEE6; --sign:#43A05A; --sign-dk:#3A8F4F;
+  --leaf:#43A05A; --line:#E5D9CA;
   --photo:"";
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -229,7 +230,7 @@ header.top{background:var(--green-dk);border-bottom:4px solid var(--sun)}
 .strip .dot{background:#18794E}
 h2{color:var(--green-dk)}
 h2::after{content:"";display:block;width:84px;height:10px;margin-top:10px;
-  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 84 10'%3E%3Cpath d='M0 5 Q 7 0 14 5 T 28 5 T 42 5 T 56 5 T 70 5 T 84 5' fill='none' stroke='%23F7941D' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat}
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 84 10'%3E%3Cpath d='M0 5 Q 7 0 14 5 T 28 5 T 42 5 T 56 5 T 70 5 T 84 5' fill='none' stroke='%2343A05A' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat}
 .day{border-color:#F1DDB6;border-radius:16px}
 .day.today{background:linear-gradient(160deg,#1B8FB0,#16437E);border-color:transparent}
 .today-tag{background:var(--sun)}
@@ -257,6 +258,39 @@ h2::after{content:"";display:block;width:84px;height:10px;margin-top:10px;
 footer{background:var(--ink)}
 .callbar{background:var(--green-dk);border-top:3px solid var(--sun)}
 @media (max-width:760px){.hero .sun{width:360px;height:360px;left:-120px;top:-120px}.wave svg{height:36px}.hero{padding-bottom:90px}}
+
+/* ===== palette: white, blue, brown, green ===== */
+body{background-image:none;background-color:#fff}
+.draft-bar{background:var(--wood)}
+header.top{border-bottom:4px solid var(--leaf)}
+.brand img{border-color:#fff}
+.hero{background:linear-gradient(180deg,#2B7FCB 0%,#3A92D6 55%,#2A80C6 100%)}
+.hero .sun{background:radial-gradient(circle,rgba(255,255,255,.55) 0 22%,rgba(255,255,255,.18) 42%,rgba(255,255,255,0) 66%)}
+.sign{background:var(--sign);border-color:var(--wood);outline-color:var(--wood-lt)}
+.sign .harry,.sign .bg{color:#fff}
+.sign h1{color:#fff;text-shadow:3px 3px 0 var(--wood)}
+.btn-gold{background:#fff;color:var(--green-dk)}
+.btn-gold:hover{background:#EAF3FB}
+header nav a.btn{color:var(--green-dk)}
+.strip{background:var(--leaf);color:#fff}
+.strip .dot{background:#fff}
+.day,.mcat,.storefront,.map{border-color:var(--line)}
+.day.today{background:var(--green)}
+.day.today h3{color:#fff}
+.today-tag{background:var(--leaf);color:#fff}
+.board{background:rgba(23,79,140,.92);border-color:var(--wood-lt)}
+.board h3,.hh h2,.drinks h2,.fun h2,.dcard h3,.tile h3{color:#fff}
+.hh .time{color:#fff}
+.mcat summary::after{color:var(--leaf)}
+.mcat .row em{color:var(--wood)}
+.menu-top .pic{border-color:#fff}
+.drinks{background:var(--sea)}
+.tile.plain{background:var(--sea)!important;color:#fff!important}
+.tile.plain:nth-of-type(4){background:var(--leaf)!important}
+.tile.plain:nth-of-type(5){background:var(--wood)!important}
+.tile.plain .cap h3,.tile.plain:nth-of-type(5) .cap h3{color:#fff!important}
+.hours tr.now td{color:var(--leaf)}
+.callbar{border-top-color:var(--leaf)}
 </style>
 </head>
 <body>
