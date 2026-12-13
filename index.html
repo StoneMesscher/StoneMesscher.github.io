@@ -72,21 +72,26 @@ p{margin:0}
 .s-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .s-row div{border-radius:8px;padding:10px;font-size:12px;font-weight:600}
 .s-call{align-self:flex-start;border-radius:6px;padding:8px 12px;font-size:13px;font-weight:700}
-/* sample 1: roofer */
-.roof .s-hero{background:#1F3A2E;color:#F2EFE6}
-.roof .s-row div{background:#E8EFE9;color:#1F3A2E}
-.roof .s-call{background:#E9B44C;color:#2B1D00}
-/* sample 2: barber */
-.barb{background:#111827;color:#F9FAFB}
-.barb .s-hero{background:linear-gradient(0deg,#B91C1C,#B91C1C) left/8px 100% no-repeat,#1F2937;color:#F9FAFB;padding-left:30px}
-.barb .s-row div{background:#1F2937;color:#F9FAFB}
-.barb .s-call{background:#F9FAFB;color:#111827}
-/* sample 3: food truck */
-.taco{background:#FFF7E8}
-.taco .s-hero{background:#F46036;color:#FFF7E8}
-.taco .s-row div{background:#FFE3B3;color:#6B2D12}
-.taco .s-call{background:#2E294E;color:#FFF7E8}
-.picker{display:flex;gap:8px;padding:12px 14px;border-top:2px solid var(--ink);background:var(--paper)}
+/* sample 1: lawn care */
+.lawn .s-hero{background:#1F4D2E;color:#F1F6EE}
+.lawn .s-row div{background:#E6F1E9;color:#1F4D2E}
+.lawn .s-call{background:#E9B44C;color:#2B1D00}
+/* sample 2: cleaning */
+.clean{background:#F7F9FF}
+.clean .s-hero{background:#3D6FD8;color:#FFFFFF}
+.clean .s-row div{background:#E8EEFB;color:#1B2340}
+.clean .s-call{background:#1B2340;color:#FFFFFF}
+/* sample 3: pressure washing */
+.wash{background:#0F2233;color:#F2F7FA}
+.wash .s-hero{background:linear-gradient(90deg,#1C7FB6 50%,#123B57 50%);color:#FFFFFF}
+.wash .s-row div{background:#17344B;color:#E3F1F8}
+.wash .s-call{background:#F5C243;color:#0F2233}
+/* sample 4: handyman */
+.handy{background:#FBF6F1}
+.handy .s-hero{background:#C1621F;color:#FFF8F2}
+.handy .s-row div{background:#F6E9DE;color:#5A3212}
+.handy .s-call{background:#2A1F14;color:#FFF8F2}
+.picker{display:flex;flex-wrap:wrap;gap:8px;padding:12px 14px;border-top:2px solid var(--ink);background:var(--paper)}
 .picker button{font:600 13px/1 "Public Sans",sans-serif;padding:8px 12px;border-radius:999px;border:1.5px solid var(--ink);background:var(--white);color:var(--ink);cursor:pointer}
 .picker button[aria-pressed="true"]{background:var(--ink);color:var(--white)}
 .sample-note{font-size:13px;color:var(--ink-2);margin-top:22px;text-align:right}
@@ -182,31 +187,38 @@ footer .wrap{border-top:1px solid #2C3B5C;padding-top:24px;display:flex;justify-
 
     <div>
       <div class="browser" aria-label="Sample website designs">
-        <div class="bar"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="url" id="url">coastalroofing.com</div></div>
+        <div class="bar"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="url" id="url">greenlinelawn.com</div></div>
         <div class="screens">
-          <div class="screen roof on" data-url="coastalroofing.com">
-            <div class="s-nav"><span>Coastal Roofing Co.</span><span>Services · Reviews · Contact</span></div>
-            <div class="s-hero"><b>Roof repairs done right the first time.</b><small>Free estimates across the Grand Strand</small></div>
-            <div class="s-row"><div>Repairs</div><div>Replacements</div><div>Storm damage</div></div>
-            <div class="s-call">Call (843) 555-0142</div>
+          <div class="screen lawn on" data-url="greenlinelawn.com">
+            <div class="s-nav"><span>Greenline Lawn Care</span><span>Services · Quote · Contact</span></div>
+            <div class="s-hero"><b>Clean cuts and sharp edges, every visit.</b><small>Weekly mowing and cleanups across the Grand Strand</small></div>
+            <div class="s-row"><div>Mowing</div><div>Cleanups</div><div>Hedges</div></div>
+            <div class="s-call">Get a free quote</div>
           </div>
-          <div class="screen barb" data-url="faderoombarbers.com" aria-hidden="true">
-            <div class="s-nav"><span>The Fade Room</span><span>Cuts · Prices · Book</span></div>
-            <div class="s-hero"><b>Walk-ins welcome. Sharp cuts, every time.</b><small>Open Tue–Sat, 9am to 7pm</small></div>
-            <div class="s-row"><div>Fade $25</div><div>Beard $15</div><div>Kids $18</div></div>
-            <div class="s-call">Book a chair</div>
+          <div class="screen clean" data-url="sparklehomecleaning.com" aria-hidden="true">
+            <div class="s-nav"><span>Sparkle Home Cleaning</span><span>Services · Book · Contact</span></div>
+            <div class="s-hero"><b>A spotless home, without lifting a finger.</b><small>Regular, deep, and move-out cleans</small></div>
+            <div class="s-row"><div>Standard</div><div>Deep clean</div><div>Move-out</div></div>
+            <div class="s-call">Book a cleaning</div>
           </div>
-          <div class="screen taco" data-url="tidewatertacos.com" aria-hidden="true">
-            <div class="s-nav"><span>Tidewater Tacos</span><span>Menu · Find us · Catering</span></div>
-            <div class="s-hero"><b>Fresh tacos, parked near you this week.</b><small>Check today's location before you head out</small></div>
-            <div class="s-row"><div>Fish tacos</div><div>Birria</div><div>Elote</div></div>
-            <div class="s-call">See today's spot</div>
+          <div class="screen wash" data-url="tidewaterpressure.com" aria-hidden="true">
+            <div class="s-nav"><span>Tidewater Pressure Washing</span><span>Services · Quote</span></div>
+            <div class="s-hero"><b>Make it look new again.</b><small>Houses, driveways, decks, and fences</small></div>
+            <div class="s-row"><div>Houses</div><div>Driveways</div><div>Decks</div></div>
+            <div class="s-call">Call (843) 555-0187</div>
+          </div>
+          <div class="screen handy" data-url="fixrighthandyman.com" aria-hidden="true">
+            <div class="s-nav"><span>FixRight Handyman</span><span>Services · Quote · Contact</span></div>
+            <div class="s-hero"><b>Your to-do list, finally done.</b><small>Repairs, mounting, painting, and odd jobs</small></div>
+            <div class="s-row"><div>Repairs</div><div>Mounting</div><div>Painting</div></div>
+            <div class="s-call">Request a quote</div>
           </div>
         </div>
         <div class="picker" role="group" aria-label="Choose a sample">
-          <button type="button" aria-pressed="true" data-i="0">Roofer</button>
-          <button type="button" aria-pressed="false" data-i="1">Barber</button>
-          <button type="button" aria-pressed="false" data-i="2">Food truck</button>
+          <button type="button" aria-pressed="true" data-i="0">Lawn care</button>
+          <button type="button" aria-pressed="false" data-i="1">Cleaning</button>
+          <button type="button" aria-pressed="false" data-i="2">Pressure washing</button>
+          <button type="button" aria-pressed="false" data-i="3">Handyman</button>
         </div>
       </div>
       <p class="sample-note">Sample designs to show the style. These businesses are made up.</p>
