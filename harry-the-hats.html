@@ -79,8 +79,9 @@ section{padding:74px 0}
 .day.today h3{color:var(--gold)}
 .day.today .when{color:var(--cream);opacity:.85}
 .day.today li{border-color:rgba(255,255,255,.25)}
-.today-tag{display:none;font-size:12px;font-weight:700;background:var(--red);color:#fff;border-radius:6px;padding:1px 7px;margin-left:6px;vertical-align:2px;font-family:Barlow,sans-serif}
-.day.today .today-tag{display:inline-block}
+.today-tag{display:none;font-size:12px;font-weight:700;background:var(--red);color:#fff;border-radius:6px;padding:1px 7px;margin-bottom:6px;font-family:Barlow,sans-serif;width:max-content}
+.day.today .today-tag{display:block}
+.day h3{display:flex;flex-direction:column-reverse}
 
 /* happy hour */
 .hh{background:var(--wood);color:var(--cream);background-image:repeating-linear-gradient(90deg,rgba(0,0,0,.06) 0 2px,transparent 2px 46px)}
@@ -151,6 +152,9 @@ footer a{color:var(--gold)}
 @media (max-width:760px){
   body{font-size:16px}
   header nav a:not(.btn){display:none}
+  header nav .num,.brand small{display:none}
+  header nav a.btn{padding:10px 16px}
+  .brand b{font-size:18px}
   .hero{padding:30px 0 44px}
   .hero .wrap,.hh .wrap,.visit .wrap{grid-template-columns:1fr}
   .hero-photo{aspect-ratio:4/3;transform:none}
@@ -181,7 +185,7 @@ footer a{color:var(--gold)}
       <a href="#menu">Menu</a>
       <a href="#fun">Game room</a>
       <a href="#visit">Find us</a>
-      <a class="btn btn-gold" href="tel:+18434499019">Call 843-449-9019</a>
+      <a class="btn btn-gold" href="tel:+18434499019">Call<span class="num"> 843-449-9019</span></a>
     </nav>
   </div>
 </header>
@@ -250,7 +254,7 @@ footer a{color:var(--gold)}
     <p class="lede">American fun food made in-house: big burgers, wings in eight flavors, pizza, seafood and steaks.</p>
     <div class="menu-grid">
       <article class="mcard">
-        <div class="pic" style="background-image:url('https://images.pexels.com/photos/41557136/pexels-photo-41557136.jpeg?auto=compress&cs=tinysrgb&w=700')"></div>
+        <div class="pic" style="background-image:url('https://images.pexels.com/photos/31228748/pexels-photo-31228748.jpeg?auto=compress&cs=tinysrgb&w=700')"></div>
         <div class="body"><h3>Starters &amp; dips</h3><ul>
           <li><b>Wings</b><span>Hot, mild, BBQ, butter-n-garlic, teriyaki, hotyaki and more</span></li>
           <li><b>Maryland-style crab dip</b><span>A beach favorite with parmesan pita chips</span></li>
